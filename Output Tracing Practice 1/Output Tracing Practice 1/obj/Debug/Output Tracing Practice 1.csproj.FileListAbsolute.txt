@@ -1,0 +1,21 @@
+D:\Summer 2024-25\OOP2\Practice Codes\Output Tracing Practice 1\Output Tracing Practice 1\bin\Debug\Output Tracing Practice 1.exe.config
+D:\Summer 2024-25\OOP2\Practice Codes\Output Tracing Practice 1\Output Tracing Practice 1\bin\Debug\Output Tracing Practice 1.exe
+D:\Summer 2024-25\OOP2\Practice Codes\Output Tracing Practice 1\Output Tracing Practice 1\bin\Debug\Output Tracing Practice 1.pdb
+D:\Summer 2024-25\OOP2\Practice Codes\Output Tracing Practice 1\Output Tracing Practice 1\obj\Debug\Output Tracing Practice 1.csproj.AssemblyReference.cache
+D:\Summer 2024-25\OOP2\Practice Codes\Output Tracing Practice 1\Output Tracing Practice 1\obj\Debug\Output Tracing Practice 1.csproj.CoreCompileInputs.cache
+D:\Summer 2024-25\OOP2\Practice Codes\Output Tracing Practice 1\Output Tracing Practice 1\obj\Debug\Output Tracing Practice 1.exe
+D:\Summer 2024-25\OOP2\Practice Codes\Output Tracing Practice 1\Output Tracing Practice 1\obj\Debug\Output Tracing Practice 1.pdb
+D:\Summer 2024-25\OOP2\Practice Codes\Output Tracing Practice 1\Output Tracing Practice 1\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+D:\Summer 2024-25\OOP2\Practice Codes\Output Tracing Practice 1\Output Tracing Practice 1\bin\Debug\NPoco.Abstractions.dll
+D:\Summer 2024-25\OOP2\Practice Codes\Output Tracing Practice 1\Output Tracing Practice 1\bin\Debug\NPoco.dll
+D:\Summer 2024-25\OOP2\Practice Codes\Output Tracing Practice 1\Output Tracing Practice 1\bin\Debug\System.Linq.Async.dll
+D:\Summer 2024-25\OOP2\Practice Codes\Output Tracing Practice 1\Output Tracing Practice 1\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+D:\Summer 2024-25\OOP2\Practice Codes\Output Tracing Practice 1\Output Tracing Practice 1\bin\Debug\System.Threading.Tasks.Extensions.dll
+D:\Summer 2024-25\OOP2\Practice Codes\Output Tracing Practice 1\Output Tracing Practice 1\bin\Debug\System.ValueTuple.dll
+D:\Summer 2024-25\OOP2\Practice Codes\Output Tracing Practice 1\Output Tracing Practice 1\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+D:\Summer 2024-25\OOP2\Practice Codes\Output Tracing Practice 1\Output Tracing Practice 1\bin\Debug\System.Linq.Async.xml
+D:\Summer 2024-25\OOP2\Practice Codes\Output Tracing Practice 1\Output Tracing Practice 1\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+D:\Summer 2024-25\OOP2\Practice Codes\Output Tracing Practice 1\Output Tracing Practice 1\bin\Debug\System.Threading.Tasks.Extensions.xml
+D:\Summer 2024-25\OOP2\Practice Codes\Output Tracing Practice 1\Output Tracing Practice 1\bin\Debug\System.ValueTuple.xml
+D:\Summer 2024-25\OOP2\Practice Codes\Output Tracing Practice 1\Output Tracing Practice 1\obj\Debug\Output Tracing Practice 1.exe.config
+D:\Summer 2024-25\OOP2\Practice Codes\Output Tracing Practice 1\Output Tracing Practice 1\obj\Debug\Output T.E75A5A04.Up2Date

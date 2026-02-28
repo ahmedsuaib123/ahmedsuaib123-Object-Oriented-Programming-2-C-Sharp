@@ -1,0 +1,16 @@
+C:\Users\DeLL\source\repos\Lab Performance 1\Bank Account\obj\Debug\Bank Account.csproj.AssemblyReference.cache
+C:\Users\DeLL\source\repos\Lab Performance 1\Bank Account\obj\Debug\Bank Account.csproj.CoreCompileInputs.cache
+C:\Users\DeLL\source\repos\Lab Performance 1\Bank Account\bin\Debug\Bank Account.exe.config
+C:\Users\DeLL\source\repos\Lab Performance 1\Bank Account\bin\Debug\Bank Account.exe
+C:\Users\DeLL\source\repos\Lab Performance 1\Bank Account\bin\Debug\Bank Account.pdb
+C:\Users\DeLL\source\repos\Lab Performance 1\Bank Account\obj\Debug\Bank Account.exe
+C:\Users\DeLL\source\repos\Lab Performance 1\Bank Account\obj\Debug\Bank Account.pdb
+C:\Users\DeLL\source\repos\Lab Performance 1\Bank Account\obj\Debug\Bank Account.exe.config
+D:\Summer 2024-25\OOP2\Practice Codes\Lab Performance 1\Bank Account\bin\Debug\Bank Account.exe.config
+D:\Summer 2024-25\OOP2\Practice Codes\Lab Performance 1\Bank Account\bin\Debug\Bank Account.exe
+D:\Summer 2024-25\OOP2\Practice Codes\Lab Performance 1\Bank Account\bin\Debug\Bank Account.pdb
+D:\Summer 2024-25\OOP2\Practice Codes\Lab Performance 1\Bank Account\obj\Debug\Bank Account.csproj.AssemblyReference.cache
+D:\Summer 2024-25\OOP2\Practice Codes\Lab Performance 1\Bank Account\obj\Debug\Bank Account.exe.config
+D:\Summer 2024-25\OOP2\Practice Codes\Lab Performance 1\Bank Account\obj\Debug\Bank Account.csproj.CoreCompileInputs.cache
+D:\Summer 2024-25\OOP2\Practice Codes\Lab Performance 1\Bank Account\obj\Debug\Bank Account.exe
+D:\Summer 2024-25\OOP2\Practice Codes\Lab Performance 1\Bank Account\obj\Debug\Bank Account.pdb

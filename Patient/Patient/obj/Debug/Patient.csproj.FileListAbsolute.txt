@@ -1,0 +1,10 @@
+D:\Summer 2024-25\OOP2\Practice Codes\Patient\Patient\bin\Debug\Patient.exe.config
+D:\Summer 2024-25\OOP2\Practice Codes\Patient\Patient\bin\Debug\Patient.exe
+D:\Summer 2024-25\OOP2\Practice Codes\Patient\Patient\bin\Debug\Patient.pdb
+D:\Summer 2024-25\OOP2\Practice Codes\Patient\Patient\obj\Debug\Patient.csproj.AssemblyReference.cache
+D:\Summer 2024-25\OOP2\Practice Codes\Patient\Patient\obj\Debug\Patient.Properties.Resources.resources
+D:\Summer 2024-25\OOP2\Practice Codes\Patient\Patient\obj\Debug\Patient.csproj.GenerateResource.cache
+D:\Summer 2024-25\OOP2\Practice Codes\Patient\Patient\obj\Debug\Patient.csproj.CoreCompileInputs.cache
+D:\Summer 2024-25\OOP2\Practice Codes\Patient\Patient\obj\Debug\Patient.exe
+D:\Summer 2024-25\OOP2\Practice Codes\Patient\Patient\obj\Debug\Patient.pdb
+D:\Summer 2024-25\OOP2\Practice Codes\Patient\Patient\obj\Debug\Patient.exe.config

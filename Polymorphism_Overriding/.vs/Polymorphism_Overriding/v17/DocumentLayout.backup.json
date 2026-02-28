@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\DeLL\\source\\repos\\Polymorphism_Overriding\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0F63393A-3B10-4190-AE18-27C196AC2AC3}|Polymorphism_Overriding\\Polymorphism_Overriding.csproj|c:\\users\\dell\\source\\repos\\polymorphism_overriding\\polymorphism_overriding\\child.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F63393A-3B10-4190-AE18-27C196AC2AC3}|Polymorphism_Overriding\\Polymorphism_Overriding.csproj|solutionrelative:polymorphism_overriding\\child.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F63393A-3B10-4190-AE18-27C196AC2AC3}|Polymorphism_Overriding\\Polymorphism_Overriding.csproj|c:\\users\\dell\\source\\repos\\polymorphism_overriding\\polymorphism_overriding\\parent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F63393A-3B10-4190-AE18-27C196AC2AC3}|Polymorphism_Overriding\\Polymorphism_Overriding.csproj|solutionrelative:polymorphism_overriding\\parent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F63393A-3B10-4190-AE18-27C196AC2AC3}|Polymorphism_Overriding\\Polymorphism_Overriding.csproj|c:\\users\\dell\\source\\repos\\polymorphism_overriding\\polymorphism_overriding\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F63393A-3B10-4190-AE18-27C196AC2AC3}|Polymorphism_Overriding\\Polymorphism_Overriding.csproj|solutionrelative:polymorphism_overriding\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Child.cs",
+              "DocumentMoniker": "C:\\Users\\DeLL\\source\\repos\\Polymorphism_Overriding\\Polymorphism_Overriding\\Child.cs",
+              "RelativeDocumentMoniker": "Polymorphism_Overriding\\Child.cs",
+              "ToolTip": "C:\\Users\\DeLL\\source\\repos\\Polymorphism_Overriding\\Polymorphism_Overriding\\Child.cs",
+              "RelativeToolTip": "Polymorphism_Overriding\\Child.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-27T20:00:31.734Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Parent.cs",
+              "DocumentMoniker": "C:\\Users\\DeLL\\source\\repos\\Polymorphism_Overriding\\Polymorphism_Overriding\\Parent.cs",
+              "RelativeDocumentMoniker": "Polymorphism_Overriding\\Parent.cs",
+              "ToolTip": "C:\\Users\\DeLL\\source\\repos\\Polymorphism_Overriding\\Polymorphism_Overriding\\Parent.cs",
+              "RelativeToolTip": "Polymorphism_Overriding\\Parent.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-27T19:59:32.518Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\DeLL\\source\\repos\\Polymorphism_Overriding\\Polymorphism_Overriding\\Program.cs",
+              "RelativeDocumentMoniker": "Polymorphism_Overriding\\Program.cs",
+              "ToolTip": "C:\\Users\\DeLL\\source\\repos\\Polymorphism_Overriding\\Polymorphism_Overriding\\Program.cs",
+              "RelativeToolTip": "Polymorphism_Overriding\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-27T19:58:59.027Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

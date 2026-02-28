@@ -1,0 +1,7 @@
+C:\Users\DeLL\source\repos\Polymorphism_Overriding\Polymorphism_Overriding\obj\Debug\Polymorphism_Overriding.csproj.AssemblyReference.cache
+C:\Users\DeLL\source\repos\Polymorphism_Overriding\Polymorphism_Overriding\obj\Debug\Polymorphism_Overriding.csproj.CoreCompileInputs.cache
+C:\Users\DeLL\source\repos\Polymorphism_Overriding\Polymorphism_Overriding\bin\Debug\Polymorphism_Overriding.exe.config
+C:\Users\DeLL\source\repos\Polymorphism_Overriding\Polymorphism_Overriding\bin\Debug\Polymorphism_Overriding.exe
+C:\Users\DeLL\source\repos\Polymorphism_Overriding\Polymorphism_Overriding\bin\Debug\Polymorphism_Overriding.pdb
+C:\Users\DeLL\source\repos\Polymorphism_Overriding\Polymorphism_Overriding\obj\Debug\Polymorphism_Overriding.exe
+C:\Users\DeLL\source\repos\Polymorphism_Overriding\Polymorphism_Overriding\obj\Debug\Polymorphism_Overriding.pdb

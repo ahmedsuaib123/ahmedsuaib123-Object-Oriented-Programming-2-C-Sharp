@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Summer 2024-25\\OOP2\\Practice Codes\\Method Parameter Modifier\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B94DF365-019E-4CB2-B42A-C46003E81BAB}|Method Parameter Modifier\\Method Parameter Modifier.csproj|d:\\summer 2024-25\\oop2\\practice codes\\method parameter modifier\\method parameter modifier\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B94DF365-019E-4CB2-B42A-C46003E81BAB}|Method Parameter Modifier\\Method Parameter Modifier.csproj|solutionrelative:method parameter modifier\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Summer 2024-25\\OOP2\\Practice Codes\\Method Parameter Modifier\\Method Parameter Modifier\\Program.cs",
+              "RelativeDocumentMoniker": "Method Parameter Modifier\\Program.cs",
+              "ToolTip": "D:\\Summer 2024-25\\OOP2\\Practice Codes\\Method Parameter Modifier\\Method Parameter Modifier\\Program.cs",
+              "RelativeToolTip": "Method Parameter Modifier\\Program.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAQwDkAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-30T08:51:34.956Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+C:\Users\DeLL\source\repos\Access_Modifier_Lab_Class_1\Access_Modifier_1\bin\Debug\Access_Modifier_1.exe.config
+C:\Users\DeLL\source\repos\Access_Modifier_Lab_Class_1\Access_Modifier_1\bin\Debug\Access_Modifier_1.exe
+C:\Users\DeLL\source\repos\Access_Modifier_Lab_Class_1\Access_Modifier_1\bin\Debug\Access_Modifier_1.pdb
+C:\Users\DeLL\source\repos\Access_Modifier_Lab_Class_1\Access_Modifier_1\bin\Debug\Access_Modifier.exe
+C:\Users\DeLL\source\repos\Access_Modifier_Lab_Class_1\Access_Modifier_1\bin\Debug\Access_Modifier.pdb
+C:\Users\DeLL\source\repos\Access_Modifier_Lab_Class_1\Access_Modifier_1\bin\Debug\Access_Modifier.exe.config
+C:\Users\DeLL\source\repos\Access_Modifier_Lab_Class_1\Access_Modifier_1\obj\Debug\Access_Modifier_1.csproj.AssemblyReference.cache
+C:\Users\DeLL\source\repos\Access_Modifier_Lab_Class_1\Access_Modifier_1\obj\Debug\Access_Modifier_1.csproj.CoreCompileInputs.cache
+C:\Users\DeLL\source\repos\Access_Modifier_Lab_Class_1\Access_Modifier_1\obj\Debug\Access_M.9070484F.Up2Date
+C:\Users\DeLL\source\repos\Access_Modifier_Lab_Class_1\Access_Modifier_1\obj\Debug\Access_Modifier_1.exe
+C:\Users\DeLL\source\repos\Access_Modifier_Lab_Class_1\Access_Modifier_1\obj\Debug\Access_Modifier_1.pdb
+C:\Users\DeLL\source\repos\Access_Modifier_Lab_Class_1\Access_Modifier_1\obj\Debug\Access_Modifier_1.exe.config

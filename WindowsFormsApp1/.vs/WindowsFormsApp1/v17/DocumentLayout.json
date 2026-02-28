@@ -1,0 +1,154 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Summer 2024-25\\OOP2\\Practice Codes\\WindowsFormsApp1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6B1A07CF-B732-4191-A6A6-AD85D72221B7}|WindowsFormsApp1\\WindowsFormsApp1.csproj|d:\\summer 2024-25\\oop2\\practice codes\\windowsformsapp1\\windowsformsapp1\\dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B1A07CF-B732-4191-A6A6-AD85D72221B7}|WindowsFormsApp1\\WindowsFormsApp1.csproj|solutionrelative:windowsformsapp1\\dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B1A07CF-B732-4191-A6A6-AD85D72221B7}|WindowsFormsApp1\\WindowsFormsApp1.csproj|D:\\Summer 2024-25\\OOP2\\Practice Codes\\WindowsFormsApp1\\windowsformsapp1\\dashboard.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B1A07CF-B732-4191-A6A6-AD85D72221B7}|WindowsFormsApp1\\WindowsFormsApp1.csproj|solutionrelative:windowsformsapp1\\dashboard.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B1A07CF-B732-4191-A6A6-AD85D72221B7}|WindowsFormsApp1\\WindowsFormsApp1.csproj|D:\\Summer 2024-25\\OOP2\\Practice Codes\\WindowsFormsApp1\\windowsformsapp1\\dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{6B1A07CF-B732-4191-A6A6-AD85D72221B7}|WindowsFormsApp1\\WindowsFormsApp1.csproj|solutionrelative:windowsformsapp1\\dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B1A07CF-B732-4191-A6A6-AD85D72221B7}|WindowsFormsApp1\\WindowsFormsApp1.csproj|D:\\Summer 2024-25\\OOP2\\Practice Codes\\WindowsFormsApp1\\windowsformsapp1\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B1A07CF-B732-4191-A6A6-AD85D72221B7}|WindowsFormsApp1\\WindowsFormsApp1.csproj|solutionrelative:windowsformsapp1\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B1A07CF-B732-4191-A6A6-AD85D72221B7}|WindowsFormsApp1\\WindowsFormsApp1.csproj|D:\\Summer 2024-25\\OOP2\\Practice Codes\\WindowsFormsApp1\\windowsformsapp1\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{6B1A07CF-B732-4191-A6A6-AD85D72221B7}|WindowsFormsApp1\\WindowsFormsApp1.csproj|solutionrelative:windowsformsapp1\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B1A07CF-B732-4191-A6A6-AD85D72221B7}|WindowsFormsApp1\\WindowsFormsApp1.csproj|D:\\Summer 2024-25\\OOP2\\Practice Codes\\WindowsFormsApp1\\windowsformsapp1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B1A07CF-B732-4191-A6A6-AD85D72221B7}|WindowsFormsApp1\\WindowsFormsApp1.csproj|solutionrelative:windowsformsapp1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B1A07CF-B732-4191-A6A6-AD85D72221B7}|WindowsFormsApp1\\WindowsFormsApp1.csproj|D:\\Summer 2024-25\\OOP2\\Practice Codes\\WindowsFormsApp1\\windowsformsapp1\\form1.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{6B1A07CF-B732-4191-A6A6-AD85D72221B7}|WindowsFormsApp1\\WindowsFormsApp1.csproj|solutionrelative:windowsformsapp1\\form1.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B1A07CF-B732-4191-A6A6-AD85D72221B7}|WindowsFormsApp1\\WindowsFormsApp1.csproj|D:\\Summer 2024-25\\OOP2\\Practice Codes\\WindowsFormsApp1\\windowsformsapp1\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B1A07CF-B732-4191-A6A6-AD85D72221B7}|WindowsFormsApp1\\WindowsFormsApp1.csproj|solutionrelative:windowsformsapp1\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Summer 2024-25\\OOP2\\Practice Codes\\WindowsFormsApp1\\WindowsFormsApp1\\Program.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp1\\Program.cs",
+              "ToolTip": "D:\\Summer 2024-25\\OOP2\\Practice Codes\\WindowsFormsApp1\\WindowsFormsApp1\\Program.cs",
+              "RelativeToolTip": "WindowsFormsApp1\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T04:14:21.184Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "D:\\Summer 2024-25\\OOP2\\Practice Codes\\WindowsFormsApp1\\WindowsFormsApp1\\Form1.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp1\\Form1.cs",
+              "ToolTip": "D:\\Summer 2024-25\\OOP2\\Practice Codes\\WindowsFormsApp1\\WindowsFormsApp1\\Form1.cs [Design]",
+              "RelativeToolTip": "WindowsFormsApp1\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T04:09:26.75Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Dashboard.cs [Design]",
+              "DocumentMoniker": "D:\\Summer 2024-25\\OOP2\\Practice Codes\\WindowsFormsApp1\\WindowsFormsApp1\\Dashboard.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp1\\Dashboard.cs",
+              "ToolTip": "D:\\Summer 2024-25\\OOP2\\Practice Codes\\WindowsFormsApp1\\WindowsFormsApp1\\Dashboard.cs [Design]",
+              "RelativeToolTip": "WindowsFormsApp1\\Dashboard.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T04:22:52.156Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Dashboard.cs",
+              "DocumentMoniker": "D:\\Summer 2024-25\\OOP2\\Practice Codes\\WindowsFormsApp1\\WindowsFormsApp1\\Dashboard.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp1\\Dashboard.cs",
+              "ToolTip": "D:\\Summer 2024-25\\OOP2\\Practice Codes\\WindowsFormsApp1\\WindowsFormsApp1\\Dashboard.cs",
+              "RelativeToolTip": "WindowsFormsApp1\\Dashboard.cs",
+              "ViewState": "AgIAAOIAAAAAAAAAAAAUwLIAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T04:23:11.089Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Dashboard.Designer.cs",
+              "DocumentMoniker": "D:\\Summer 2024-25\\OOP2\\Practice Codes\\WindowsFormsApp1\\WindowsFormsApp1\\Dashboard.Designer.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp1\\Dashboard.Designer.cs",
+              "ToolTip": "D:\\Summer 2024-25\\OOP2\\Practice Codes\\WindowsFormsApp1\\WindowsFormsApp1\\Dashboard.Designer.cs",
+              "RelativeToolTip": "WindowsFormsApp1\\Dashboard.Designer.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAqwDsAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T04:33:08.986Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "D:\\Summer 2024-25\\OOP2\\Practice Codes\\WindowsFormsApp1\\WindowsFormsApp1\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp1\\Form1.Designer.cs",
+              "ToolTip": "D:\\Summer 2024-25\\OOP2\\Practice Codes\\WindowsFormsApp1\\WindowsFormsApp1\\Form1.Designer.cs",
+              "RelativeToolTip": "WindowsFormsApp1\\Form1.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T04:14:38.749Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Form1.resx",
+              "DocumentMoniker": "D:\\Summer 2024-25\\OOP2\\Practice Codes\\WindowsFormsApp1\\WindowsFormsApp1\\Form1.resx",
+              "RelativeDocumentMoniker": "WindowsFormsApp1\\Form1.resx",
+              "ToolTip": "D:\\Summer 2024-25\\OOP2\\Practice Codes\\WindowsFormsApp1\\WindowsFormsApp1\\Form1.resx",
+              "RelativeToolTip": "WindowsFormsApp1\\Form1.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2025-08-29T04:14:40.356Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "D:\\Summer 2024-25\\OOP2\\Practice Codes\\WindowsFormsApp1\\WindowsFormsApp1\\Form1.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp1\\Form1.cs",
+              "ToolTip": "D:\\Summer 2024-25\\OOP2\\Practice Codes\\WindowsFormsApp1\\WindowsFormsApp1\\Form1.cs",
+              "RelativeToolTip": "WindowsFormsApp1\\Form1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T04:20:14.027Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

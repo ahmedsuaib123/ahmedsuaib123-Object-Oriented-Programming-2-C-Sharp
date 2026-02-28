@@ -1,0 +1,45 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Summer 2024-25\\OOP2\\Practice Codes\\Multicast Delegates\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{263C2168-E9AF-468B-82EB-942BCFDA0C46}|Multicast Delegates\\Multicast Delegates.csproj|d:\\summer 2024-25\\oop2\\practice codes\\multicast delegates\\multicast delegates\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{263C2168-E9AF-468B-82EB-942BCFDA0C46}|Multicast Delegates\\Multicast Delegates.csproj|solutionrelative:multicast delegates\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Summer 2024-25\\OOP2\\Practice Codes\\Multicast Delegates\\Multicast Delegates\\Program.cs",
+              "RelativeDocumentMoniker": "Multicast Delegates\\Program.cs",
+              "ToolTip": "D:\\Summer 2024-25\\OOP2\\Practice Codes\\Multicast Delegates\\Multicast Delegates\\Program.cs*",
+              "RelativeToolTip": "Multicast Delegates\\Program.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T06:07:08.661Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

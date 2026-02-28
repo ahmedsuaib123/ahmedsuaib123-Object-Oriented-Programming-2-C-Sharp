@@ -1,0 +1,12 @@
+D:\Summer 2024-25\OOP2\Practice Codes\Calculator\Calculator\bin\Debug\Calculator.exe.config
+D:\Summer 2024-25\OOP2\Practice Codes\Calculator\Calculator\bin\Debug\Calculator.exe
+D:\Summer 2024-25\OOP2\Practice Codes\Calculator\Calculator\bin\Debug\Calculator.pdb
+D:\Summer 2024-25\OOP2\Practice Codes\Calculator\Calculator\obj\Debug\Calculator.csproj.AssemblyReference.cache
+D:\Summer 2024-25\OOP2\Practice Codes\Calculator\Calculator\obj\Debug\Calculator.Properties.Resources.resources
+D:\Summer 2024-25\OOP2\Practice Codes\Calculator\Calculator\obj\Debug\Calculator.csproj.GenerateResource.cache
+D:\Summer 2024-25\OOP2\Practice Codes\Calculator\Calculator\obj\Debug\Calculator.csproj.CoreCompileInputs.cache
+D:\Summer 2024-25\OOP2\Practice Codes\Calculator\Calculator\obj\Debug\Calculator.exe
+D:\Summer 2024-25\OOP2\Practice Codes\Calculator\Calculator\obj\Debug\Calculator.pdb
+D:\Summer 2024-25\OOP2\Practice Codes\Calculator\Calculator\obj\Debug\Calculator.exe.config
+D:\Summer 2024-25\OOP2\Practice Codes\Calculator\Calculator\obj\Debug\Calculator.Calculator.resources
+D:\Summer 2024-25\OOP2\Practice Codes\Calculator\Calculator\obj\Debug\Calculator.GuessNumber.resources

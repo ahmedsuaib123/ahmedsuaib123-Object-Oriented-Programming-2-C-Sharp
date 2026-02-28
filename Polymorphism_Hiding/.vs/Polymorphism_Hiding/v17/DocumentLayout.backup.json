@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\DeLL\\source\\repos\\Polymorphism_Hiding\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D21C3BEA-AB6C-4E8F-AB2C-E14F67FA54E3}|Polymorphism_Hiding\\Polymorphism_Hiding.csproj|c:\\users\\dell\\source\\repos\\polymorphism_hiding\\polymorphism_hiding\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D21C3BEA-AB6C-4E8F-AB2C-E14F67FA54E3}|Polymorphism_Hiding\\Polymorphism_Hiding.csproj|solutionrelative:polymorphism_hiding\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D21C3BEA-AB6C-4E8F-AB2C-E14F67FA54E3}|Polymorphism_Hiding\\Polymorphism_Hiding.csproj|c:\\users\\dell\\source\\repos\\polymorphism_hiding\\polymorphism_hiding\\derived.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D21C3BEA-AB6C-4E8F-AB2C-E14F67FA54E3}|Polymorphism_Hiding\\Polymorphism_Hiding.csproj|solutionrelative:polymorphism_hiding\\derived.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D21C3BEA-AB6C-4E8F-AB2C-E14F67FA54E3}|Polymorphism_Hiding\\Polymorphism_Hiding.csproj|c:\\users\\dell\\source\\repos\\polymorphism_hiding\\polymorphism_hiding\\base.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D21C3BEA-AB6C-4E8F-AB2C-E14F67FA54E3}|Polymorphism_Hiding\\Polymorphism_Hiding.csproj|solutionrelative:polymorphism_hiding\\base.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Derived.cs",
+              "DocumentMoniker": "C:\\Users\\DeLL\\source\\repos\\Polymorphism_Hiding\\Polymorphism_Hiding\\Derived.cs",
+              "RelativeDocumentMoniker": "Polymorphism_Hiding\\Derived.cs",
+              "ToolTip": "C:\\Users\\DeLL\\source\\repos\\Polymorphism_Hiding\\Polymorphism_Hiding\\Derived.cs",
+              "RelativeToolTip": "Polymorphism_Hiding\\Derived.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-27T20:08:09.079Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Base.cs",
+              "DocumentMoniker": "C:\\Users\\DeLL\\source\\repos\\Polymorphism_Hiding\\Polymorphism_Hiding\\Base.cs",
+              "RelativeDocumentMoniker": "Polymorphism_Hiding\\Base.cs",
+              "ToolTip": "C:\\Users\\DeLL\\source\\repos\\Polymorphism_Hiding\\Polymorphism_Hiding\\Base.cs",
+              "RelativeToolTip": "Polymorphism_Hiding\\Base.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-27T20:07:51.799Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\DeLL\\source\\repos\\Polymorphism_Hiding\\Polymorphism_Hiding\\Program.cs",
+              "RelativeDocumentMoniker": "Polymorphism_Hiding\\Program.cs",
+              "ToolTip": "C:\\Users\\DeLL\\source\\repos\\Polymorphism_Hiding\\Polymorphism_Hiding\\Program.cs",
+              "RelativeToolTip": "Polymorphism_Hiding\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-27T20:07:22.123Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+C:\Users\DeLL\source\repos\Access_Modifier_Lab_Class_1\Access_Modifier\bin\Debug\Access_Modifier.exe.config
+C:\Users\DeLL\source\repos\Access_Modifier_Lab_Class_1\Access_Modifier\bin\Debug\Access_Modifier.exe
+C:\Users\DeLL\source\repos\Access_Modifier_Lab_Class_1\Access_Modifier\bin\Debug\Access_Modifier.pdb
+C:\Users\DeLL\source\repos\Access_Modifier_Lab_Class_1\Access_Modifier\obj\Debug\Access_Modifier.csproj.AssemblyReference.cache
+C:\Users\DeLL\source\repos\Access_Modifier_Lab_Class_1\Access_Modifier\obj\Debug\Access_Modifier.csproj.CoreCompileInputs.cache
+C:\Users\DeLL\source\repos\Access_Modifier_Lab_Class_1\Access_Modifier\obj\Debug\Access_Modifier.exe
+C:\Users\DeLL\source\repos\Access_Modifier_Lab_Class_1\Access_Modifier\obj\Debug\Access_Modifier.pdb
+C:\Users\DeLL\source\repos\Access_Modifier_Lab_Class_1\Access_Modifier\obj\Debug\Access_Modifier.exe.config

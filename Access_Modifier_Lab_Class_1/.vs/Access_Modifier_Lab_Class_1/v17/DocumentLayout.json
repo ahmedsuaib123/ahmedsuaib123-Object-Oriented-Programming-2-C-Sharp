@@ -1,0 +1,101 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Summer 2024-25\\OOP2\\Practice Codes\\Access_Modifier_Lab_Class_1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B778B4AF-7DC0-432B-B499-7A0E8F77131B}|Access_Modifier_1\\Access_Modifier_1.csproj|d:\\summer 2024-25\\oop2\\practice codes\\access_modifier_lab_class_1\\access_modifier_1\\class5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B778B4AF-7DC0-432B-B499-7A0E8F77131B}|Access_Modifier_1\\Access_Modifier_1.csproj|solutionrelative:access_modifier_1\\class5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B778B4AF-7DC0-432B-B499-7A0E8F77131B}|Access_Modifier_1\\Access_Modifier_1.csproj|D:\\Summer 2024-25\\OOP2\\Practice Codes\\Access_Modifier_Lab_Class_1\\Access_Modifier_1\\Class4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B778B4AF-7DC0-432B-B499-7A0E8F77131B}|Access_Modifier_1\\Access_Modifier_1.csproj|solutionrelative:Access_Modifier_1\\Class4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D39C907E-56B7-4B60-9DD5-B46AD15EAA56}|Access_Modifier\\Access_Modifier.csproj|D:\\Summer 2024-25\\OOP2\\Practice Codes\\Access_Modifier_Lab_Class_1\\Access_Modifier\\Class3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D39C907E-56B7-4B60-9DD5-B46AD15EAA56}|Access_Modifier\\Access_Modifier.csproj|solutionrelative:Access_Modifier\\Class3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D39C907E-56B7-4B60-9DD5-B46AD15EAA56}|Access_Modifier\\Access_Modifier.csproj|D:\\Summer 2024-25\\OOP2\\Practice Codes\\Access_Modifier_Lab_Class_1\\Access_Modifier\\Class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D39C907E-56B7-4B60-9DD5-B46AD15EAA56}|Access_Modifier\\Access_Modifier.csproj|solutionrelative:Access_Modifier\\Class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D39C907E-56B7-4B60-9DD5-B46AD15EAA56}|Access_Modifier\\Access_Modifier.csproj|D:\\Summer 2024-25\\OOP2\\Practice Codes\\Access_Modifier_Lab_Class_1\\access_modifier\\class2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D39C907E-56B7-4B60-9DD5-B46AD15EAA56}|Access_Modifier\\Access_Modifier.csproj|solutionrelative:access_modifier\\class2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Class5.cs",
+              "DocumentMoniker": "D:\\Summer 2024-25\\OOP2\\Practice Codes\\Access_Modifier_Lab_Class_1\\Access_Modifier_1\\Class5.cs",
+              "RelativeDocumentMoniker": "Access_Modifier_1\\Class5.cs",
+              "ToolTip": "D:\\Summer 2024-25\\OOP2\\Practice Codes\\Access_Modifier_Lab_Class_1\\Access_Modifier_1\\Class5.cs",
+              "RelativeToolTip": "Access_Modifier_1\\Class5.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAAABEAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-20T16:17:59.518Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Class4.cs",
+              "DocumentMoniker": "D:\\Summer 2024-25\\OOP2\\Practice Codes\\Access_Modifier_Lab_Class_1\\Access_Modifier_1\\Class4.cs",
+              "RelativeDocumentMoniker": "Access_Modifier_1\\Class4.cs",
+              "ToolTip": "D:\\Summer 2024-25\\OOP2\\Practice Codes\\Access_Modifier_Lab_Class_1\\Access_Modifier_1\\Class4.cs",
+              "RelativeToolTip": "Access_Modifier_1\\Class4.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-20T15:48:00.403Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Class3.cs",
+              "DocumentMoniker": "D:\\Summer 2024-25\\OOP2\\Practice Codes\\Access_Modifier_Lab_Class_1\\Access_Modifier\\Class3.cs",
+              "RelativeDocumentMoniker": "Access_Modifier\\Class3.cs",
+              "ToolTip": "D:\\Summer 2024-25\\OOP2\\Practice Codes\\Access_Modifier_Lab_Class_1\\Access_Modifier\\Class3.cs",
+              "RelativeToolTip": "Access_Modifier\\Class3.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-20T09:11:48.613Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Class2.cs",
+              "DocumentMoniker": "D:\\Summer 2024-25\\OOP2\\Practice Codes\\Access_Modifier_Lab_Class_1\\Access_Modifier\\Class2.cs",
+              "RelativeDocumentMoniker": "Access_Modifier\\Class2.cs",
+              "ToolTip": "D:\\Summer 2024-25\\OOP2\\Practice Codes\\Access_Modifier_Lab_Class_1\\Access_Modifier\\Class2.cs",
+              "RelativeToolTip": "Access_Modifier\\Class2.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-20T09:04:46.217Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "D:\\Summer 2024-25\\OOP2\\Practice Codes\\Access_Modifier_Lab_Class_1\\Access_Modifier\\Class1.cs",
+              "RelativeDocumentMoniker": "Access_Modifier\\Class1.cs",
+              "ToolTip": "D:\\Summer 2024-25\\OOP2\\Practice Codes\\Access_Modifier_Lab_Class_1\\Access_Modifier\\Class1.cs",
+              "RelativeToolTip": "Access_Modifier\\Class1.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAQwAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-20T08:39:42.406Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

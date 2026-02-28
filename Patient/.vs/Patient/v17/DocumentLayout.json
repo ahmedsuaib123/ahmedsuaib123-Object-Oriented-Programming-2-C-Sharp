@@ -1,0 +1,90 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Summer 2024-25\\OOP2\\Practice Codes\\Patient\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6F912578-B272-4A5C-9618-9042612086F3}|Patient\\Patient.csproj|D:\\Summer 2024-25\\OOP2\\Practice Codes\\Patient\\patient\\patientdashboard.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F912578-B272-4A5C-9618-9042612086F3}|Patient\\Patient.csproj|solutionrelative:patient\\patientdashboard.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F912578-B272-4A5C-9618-9042612086F3}|Patient\\Patient.csproj|d:\\summer 2024-25\\oop2\\practice codes\\patient\\patient\\patientdashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F912578-B272-4A5C-9618-9042612086F3}|Patient\\Patient.csproj|solutionrelative:patient\\patientdashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F912578-B272-4A5C-9618-9042612086F3}|Patient\\Patient.csproj|D:\\Summer 2024-25\\OOP2\\Practice Codes\\Patient\\patient\\patientdashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{6F912578-B272-4A5C-9618-9042612086F3}|Patient\\Patient.csproj|solutionrelative:patient\\patientdashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F912578-B272-4A5C-9618-9042612086F3}|Patient\\Patient.csproj|D:\\Summer 2024-25\\OOP2\\Practice Codes\\Patient\\patient\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F912578-B272-4A5C-9618-9042612086F3}|Patient\\Patient.csproj|solutionrelative:patient\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Summer 2024-25\\OOP2\\Practice Codes\\Patient\\Patient\\Program.cs",
+              "RelativeDocumentMoniker": "Patient\\Program.cs",
+              "ToolTip": "D:\\Summer 2024-25\\OOP2\\Practice Codes\\Patient\\Patient\\Program.cs",
+              "RelativeToolTip": "Patient\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-21T06:37:26.216Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PatientDashboard.Designer.cs",
+              "DocumentMoniker": "D:\\Summer 2024-25\\OOP2\\Practice Codes\\Patient\\Patient\\PatientDashboard.Designer.cs",
+              "RelativeDocumentMoniker": "Patient\\PatientDashboard.Designer.cs",
+              "ToolTip": "D:\\Summer 2024-25\\OOP2\\Practice Codes\\Patient\\Patient\\PatientDashboard.Designer.cs",
+              "RelativeToolTip": "Patient\\PatientDashboard.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAJEAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-21T06:37:27.877Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PatientDashboard.cs",
+              "DocumentMoniker": "D:\\Summer 2024-25\\OOP2\\Practice Codes\\Patient\\Patient\\PatientDashboard.cs",
+              "RelativeDocumentMoniker": "Patient\\PatientDashboard.cs",
+              "ToolTip": "D:\\Summer 2024-25\\OOP2\\Practice Codes\\Patient\\Patient\\PatientDashboard.cs",
+              "RelativeToolTip": "Patient\\PatientDashboard.cs",
+              "ViewState": "AgIAAJ0AAAAAAAAAAAAqwOUAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-21T06:37:20.964Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PatientDashboard.cs [Design]",
+              "DocumentMoniker": "D:\\Summer 2024-25\\OOP2\\Practice Codes\\Patient\\Patient\\PatientDashboard.cs",
+              "RelativeDocumentMoniker": "Patient\\PatientDashboard.cs",
+              "ToolTip": "D:\\Summer 2024-25\\OOP2\\Practice Codes\\Patient\\Patient\\PatientDashboard.cs [Design]",
+              "RelativeToolTip": "Patient\\PatientDashboard.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-21T06:37:08.729Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

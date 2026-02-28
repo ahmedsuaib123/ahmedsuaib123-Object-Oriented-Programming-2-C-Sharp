@@ -1,0 +1,8 @@
+D:\Summer 2024-25\OOP2\Practice Codes\OOP2 FInal_1\OOP2 FInal_1\bin\Debug\OOP2 FInal_1.exe.config
+D:\Summer 2024-25\OOP2\Practice Codes\OOP2 FInal_1\OOP2 FInal_1\bin\Debug\OOP2 FInal_1.exe
+D:\Summer 2024-25\OOP2\Practice Codes\OOP2 FInal_1\OOP2 FInal_1\bin\Debug\OOP2 FInal_1.pdb
+D:\Summer 2024-25\OOP2\Practice Codes\OOP2 FInal_1\OOP2 FInal_1\obj\Debug\OOP2 FInal_1.csproj.AssemblyReference.cache
+D:\Summer 2024-25\OOP2\Practice Codes\OOP2 FInal_1\OOP2 FInal_1\obj\Debug\OOP2 FInal_1.csproj.CoreCompileInputs.cache
+D:\Summer 2024-25\OOP2\Practice Codes\OOP2 FInal_1\OOP2 FInal_1\obj\Debug\OOP2 FInal_1.exe
+D:\Summer 2024-25\OOP2\Practice Codes\OOP2 FInal_1\OOP2 FInal_1\obj\Debug\OOP2 FInal_1.pdb
+D:\Summer 2024-25\OOP2\Practice Codes\OOP2 FInal_1\OOP2 FInal_1\obj\Debug\OOP2 FInal_1.exe.config

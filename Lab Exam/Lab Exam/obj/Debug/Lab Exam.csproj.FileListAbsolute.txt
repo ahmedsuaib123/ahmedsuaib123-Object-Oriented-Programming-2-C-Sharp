@@ -1,0 +1,8 @@
+D:\Summer 2024-25\OOP2\Practice Codes\Lab Exam\Lab Exam\bin\Debug\Lab Exam.exe.config
+D:\Summer 2024-25\OOP2\Practice Codes\Lab Exam\Lab Exam\bin\Debug\Lab Exam.exe
+D:\Summer 2024-25\OOP2\Practice Codes\Lab Exam\Lab Exam\bin\Debug\Lab Exam.pdb
+D:\Summer 2024-25\OOP2\Practice Codes\Lab Exam\Lab Exam\obj\Debug\Lab Exam.csproj.AssemblyReference.cache
+D:\Summer 2024-25\OOP2\Practice Codes\Lab Exam\Lab Exam\obj\Debug\Lab Exam.csproj.CoreCompileInputs.cache
+D:\Summer 2024-25\OOP2\Practice Codes\Lab Exam\Lab Exam\obj\Debug\Lab Exam.exe
+D:\Summer 2024-25\OOP2\Practice Codes\Lab Exam\Lab Exam\obj\Debug\Lab Exam.pdb
+D:\Summer 2024-25\OOP2\Practice Codes\Lab Exam\Lab Exam\obj\Debug\Lab Exam.exe.config

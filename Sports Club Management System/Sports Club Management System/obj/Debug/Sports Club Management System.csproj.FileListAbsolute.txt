@@ -1,0 +1,8 @@
+D:\Summer 2024-25\OOP2\Practice Codes\Sports Club Management System\Sports Club Management System\obj\Debug\Sports Club Management System.csproj.AssemblyReference.cache
+D:\Summer 2024-25\OOP2\Practice Codes\Sports Club Management System\Sports Club Management System\obj\Debug\Sports Club Management System.csproj.CoreCompileInputs.cache
+D:\Summer 2024-25\OOP2\Practice Codes\Sports Club Management System\Sports Club Management System\bin\Debug\Sports Club Management System.exe.config
+D:\Summer 2024-25\OOP2\Practice Codes\Sports Club Management System\Sports Club Management System\bin\Debug\Sports Club Management System.exe
+D:\Summer 2024-25\OOP2\Practice Codes\Sports Club Management System\Sports Club Management System\bin\Debug\Sports Club Management System.pdb
+D:\Summer 2024-25\OOP2\Practice Codes\Sports Club Management System\Sports Club Management System\obj\Debug\Sports Club Management System.exe
+D:\Summer 2024-25\OOP2\Practice Codes\Sports Club Management System\Sports Club Management System\obj\Debug\Sports Club Management System.pdb
+D:\Summer 2024-25\OOP2\Practice Codes\Sports Club Management System\Sports Club Management System\obj\Debug\Sports Club Management System.exe.config

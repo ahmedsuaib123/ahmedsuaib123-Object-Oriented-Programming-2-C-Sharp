@@ -1,0 +1,8 @@
+D:\Summer 2024-25\OOP2\Practice Codes\Bank Account Management System\Bank Account Management System\bin\Debug\Bank Account Management System.exe.config
+D:\Summer 2024-25\OOP2\Practice Codes\Bank Account Management System\Bank Account Management System\bin\Debug\Bank Account Management System.exe
+D:\Summer 2024-25\OOP2\Practice Codes\Bank Account Management System\Bank Account Management System\bin\Debug\Bank Account Management System.pdb
+D:\Summer 2024-25\OOP2\Practice Codes\Bank Account Management System\Bank Account Management System\obj\Debug\Bank Account Management System.csproj.AssemblyReference.cache
+D:\Summer 2024-25\OOP2\Practice Codes\Bank Account Management System\Bank Account Management System\obj\Debug\Bank Account Management System.csproj.CoreCompileInputs.cache
+D:\Summer 2024-25\OOP2\Practice Codes\Bank Account Management System\Bank Account Management System\obj\Debug\Bank Account Management System.exe
+D:\Summer 2024-25\OOP2\Practice Codes\Bank Account Management System\Bank Account Management System\obj\Debug\Bank Account Management System.pdb
+D:\Summer 2024-25\OOP2\Practice Codes\Bank Account Management System\Bank Account Management System\obj\Debug\Bank Account Management System.exe.config

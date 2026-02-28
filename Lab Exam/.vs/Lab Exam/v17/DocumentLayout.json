@@ -1,0 +1,122 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Summer 2024-25\\OOP2\\Practice Codes\\Lab Exam\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D5AB01FB-80F5-4585-A3A5-8625BD1C44CD}|Lab Exam\\Lab Exam.csproj|d:\\summer 2024-25\\oop2\\practice codes\\lab exam\\lab exam\\member.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D5AB01FB-80F5-4585-A3A5-8625BD1C44CD}|Lab Exam\\Lab Exam.csproj|solutionrelative:lab exam\\member.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D5AB01FB-80F5-4585-A3A5-8625BD1C44CD}|Lab Exam\\Lab Exam.csproj|d:\\summer 2024-25\\oop2\\practice codes\\lab exam\\lab exam\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D5AB01FB-80F5-4585-A3A5-8625BD1C44CD}|Lab Exam\\Lab Exam.csproj|solutionrelative:lab exam\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D5AB01FB-80F5-4585-A3A5-8625BD1C44CD}|Lab Exam\\Lab Exam.csproj|d:\\summer 2024-25\\oop2\\practice codes\\lab exam\\lab exam\\staff.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D5AB01FB-80F5-4585-A3A5-8625BD1C44CD}|Lab Exam\\Lab Exam.csproj|solutionrelative:lab exam\\staff.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D5AB01FB-80F5-4585-A3A5-8625BD1C44CD}|Lab Exam\\Lab Exam.csproj|d:\\summer 2024-25\\oop2\\practice codes\\lab exam\\lab exam\\player.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D5AB01FB-80F5-4585-A3A5-8625BD1C44CD}|Lab Exam\\Lab Exam.csproj|solutionrelative:lab exam\\player.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D5AB01FB-80F5-4585-A3A5-8625BD1C44CD}|Lab Exam\\Lab Exam.csproj|d:\\summer 2024-25\\oop2\\practice codes\\lab exam\\lab exam\\address.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D5AB01FB-80F5-4585-A3A5-8625BD1C44CD}|Lab Exam\\Lab Exam.csproj|solutionrelative:lab exam\\address.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D5AB01FB-80F5-4585-A3A5-8625BD1C44CD}|Lab Exam\\Lab Exam.csproj|d:\\summer 2024-25\\oop2\\practice codes\\lab exam\\lab exam\\clubcommittee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D5AB01FB-80F5-4585-A3A5-8625BD1C44CD}|Lab Exam\\Lab Exam.csproj|solutionrelative:lab exam\\clubcommittee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ClubCommittee.cs",
+              "DocumentMoniker": "D:\\Summer 2024-25\\OOP2\\Practice Codes\\Lab Exam\\Lab Exam\\ClubCommittee.cs",
+              "RelativeDocumentMoniker": "Lab Exam\\ClubCommittee.cs",
+              "ToolTip": "D:\\Summer 2024-25\\OOP2\\Practice Codes\\Lab Exam\\Lab Exam\\ClubCommittee.cs",
+              "RelativeToolTip": "Lab Exam\\ClubCommittee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T06:34:16.487Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Staff.cs",
+              "DocumentMoniker": "D:\\Summer 2024-25\\OOP2\\Practice Codes\\Lab Exam\\Lab Exam\\Staff.cs",
+              "RelativeDocumentMoniker": "Lab Exam\\Staff.cs",
+              "ToolTip": "D:\\Summer 2024-25\\OOP2\\Practice Codes\\Lab Exam\\Lab Exam\\Staff.cs",
+              "RelativeToolTip": "Lab Exam\\Staff.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAqwC0AAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T05:39:07.579Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Player.cs",
+              "DocumentMoniker": "D:\\Summer 2024-25\\OOP2\\Practice Codes\\Lab Exam\\Lab Exam\\Player.cs",
+              "RelativeDocumentMoniker": "Lab Exam\\Player.cs",
+              "ToolTip": "D:\\Summer 2024-25\\OOP2\\Practice Codes\\Lab Exam\\Lab Exam\\Player.cs",
+              "RelativeToolTip": "Lab Exam\\Player.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAAAQwFMAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T05:38:40.163Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Address.cs",
+              "DocumentMoniker": "D:\\Summer 2024-25\\OOP2\\Practice Codes\\Lab Exam\\Lab Exam\\Address.cs",
+              "RelativeDocumentMoniker": "Lab Exam\\Address.cs",
+              "ToolTip": "D:\\Summer 2024-25\\OOP2\\Practice Codes\\Lab Exam\\Lab Exam\\Address.cs",
+              "RelativeToolTip": "Lab Exam\\Address.cs",
+              "ViewState": "AgIAADYAAAAAAAAAAAAqwFIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T05:21:50.314Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Member.cs",
+              "DocumentMoniker": "D:\\Summer 2024-25\\OOP2\\Practice Codes\\Lab Exam\\Lab Exam\\Member.cs",
+              "RelativeDocumentMoniker": "Lab Exam\\Member.cs",
+              "ToolTip": "D:\\Summer 2024-25\\OOP2\\Practice Codes\\Lab Exam\\Lab Exam\\Member.cs",
+              "RelativeToolTip": "Lab Exam\\Member.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAAAEwAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T05:11:11.176Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Summer 2024-25\\OOP2\\Practice Codes\\Lab Exam\\Lab Exam\\Program.cs",
+              "RelativeDocumentMoniker": "Lab Exam\\Program.cs",
+              "ToolTip": "D:\\Summer 2024-25\\OOP2\\Practice Codes\\Lab Exam\\Lab Exam\\Program.cs",
+              "RelativeToolTip": "Lab Exam\\Program.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAACUAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T05:10:07.468Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

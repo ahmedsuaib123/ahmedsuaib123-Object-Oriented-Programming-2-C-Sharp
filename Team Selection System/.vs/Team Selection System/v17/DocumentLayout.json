@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Summer 2024-25\\OOP2\\Practice Codes\\Team Selection System\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AB96FC3E-B5D0-4746-9495-F1E8F1696697}|Team Selection System\\Team Selection System.csproj|d:\\summer 2024-25\\oop2\\practice codes\\team selection system\\team selection system\\player.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB96FC3E-B5D0-4746-9495-F1E8F1696697}|Team Selection System\\Team Selection System.csproj|solutionrelative:team selection system\\player.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB96FC3E-B5D0-4746-9495-F1E8F1696697}|Team Selection System\\Team Selection System.csproj|d:\\summer 2024-25\\oop2\\practice codes\\team selection system\\team selection system\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB96FC3E-B5D0-4746-9495-F1E8F1696697}|Team Selection System\\Team Selection System.csproj|solutionrelative:team selection system\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB96FC3E-B5D0-4746-9495-F1E8F1696697}|Team Selection System\\Team Selection System.csproj|d:\\summer 2024-25\\oop2\\practice codes\\team selection system\\team selection system\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB96FC3E-B5D0-4746-9495-F1E8F1696697}|Team Selection System\\Team Selection System.csproj|solutionrelative:team selection system\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB96FC3E-B5D0-4746-9495-F1E8F1696697}|Team Selection System\\Team Selection System.csproj|d:\\summer 2024-25\\oop2\\practice codes\\team selection system\\team selection system\\coach.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB96FC3E-B5D0-4746-9495-F1E8F1696697}|Team Selection System\\Team Selection System.csproj|solutionrelative:team selection system\\coach.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Coach.cs",
+              "DocumentMoniker": "D:\\Summer 2024-25\\OOP2\\Practice Codes\\Team Selection System\\Team Selection System\\Coach.cs",
+              "RelativeDocumentMoniker": "Team Selection System\\Coach.cs",
+              "ToolTip": "D:\\Summer 2024-25\\OOP2\\Practice Codes\\Team Selection System\\Team Selection System\\Coach.cs",
+              "RelativeToolTip": "Team Selection System\\Coach.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-26T17:55:30.718Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Player.cs",
+              "DocumentMoniker": "D:\\Summer 2024-25\\OOP2\\Practice Codes\\Team Selection System\\Team Selection System\\Player.cs",
+              "RelativeDocumentMoniker": "Team Selection System\\Player.cs",
+              "ToolTip": "D:\\Summer 2024-25\\OOP2\\Practice Codes\\Team Selection System\\Team Selection System\\Player.cs",
+              "RelativeToolTip": "Team Selection System\\Player.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-26T17:55:10.629Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Person.cs",
+              "DocumentMoniker": "D:\\Summer 2024-25\\OOP2\\Practice Codes\\Team Selection System\\Team Selection System\\Person.cs",
+              "RelativeDocumentMoniker": "Team Selection System\\Person.cs",
+              "ToolTip": "D:\\Summer 2024-25\\OOP2\\Practice Codes\\Team Selection System\\Team Selection System\\Person.cs",
+              "RelativeToolTip": "Team Selection System\\Person.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAqwBMAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-26T17:40:36.333Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Summer 2024-25\\OOP2\\Practice Codes\\Team Selection System\\Team Selection System\\Program.cs",
+              "RelativeDocumentMoniker": "Team Selection System\\Program.cs",
+              "ToolTip": "D:\\Summer 2024-25\\OOP2\\Practice Codes\\Team Selection System\\Team Selection System\\Program.cs",
+              "RelativeToolTip": "Team Selection System\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-26T17:39:16.374Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
